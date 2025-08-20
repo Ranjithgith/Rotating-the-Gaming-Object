@@ -37,7 +37,30 @@ To add our C# Script file to our selected object, click on the C# Script file an
 Stop
 
 ## Program:
+```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class RANJIT : MonoBehaviour
+{
+    // Start is called before the first frame update
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        transform.RotateAround(Vector3.left,Vector3.up,40*Time.deltaTime);
+    }
+}
+```
 
 ## Output:
+<img width="1897" height="1089" alt="Screenshot 2025-08-19 090311" src="https://github.com/user-attachments/assets/e9f3899e-195d-4173-a568-99e8858e18df" />
+
 
 ## Result:
+Thus the output for the rotating the object successfully displayed.
